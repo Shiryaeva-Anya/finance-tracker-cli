@@ -339,7 +339,7 @@ $LASTEXITCODE
 
 ## 13. Репозиторий
 
-GitHub: ССЫЛКА_НА_РЕПОЗИТОРИЙ
+GitHub: https://github.com/Shiryaeva-Anya/finance-tracker-cli.git
 
 ## 14. Автор
 
