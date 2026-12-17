@@ -377,9 +377,26 @@ python main.py --mode stats --verbose
 ```bash
 git log --graph --oneline --all
 ```
-
-Вставить сюда результат после завершения работы с Git-ветками и отправки проекта на GitHub.
-
+```text
+*   54bd7d7 (HEAD -> main) merge: integrate test data feature
+|\  
+| * e6d75f6 (feature/tests) test: add sample transaction dataset
+|/  
+*   fd3c065 merge: integrate finance analysis feature
+|\  
+| * c9ef8c4 (feature/finance-analysis)  feat: add decorators and processing pipeline
+| * 038a140 feat: add finance analysis and filters
+* | e402a7c docs: add project documentation and examples
+* | fab3e62 test: add project test suite
+* | 5cc0633  feat: add decorators and processing pipeline
+* | ac9b265 feat: add finance analysis and filters
+|/  
+* 05811f4 feat: add application entry point and logging
+ \ 
+  * f0a2b64 chore: add project configuration
+* 1305576 (backup/finance-anlysis) docs: add project development description
+* 4f830e3 (backup/tests) feat: add initial finance tracker project
+```
 ---
 
 *Отчёт подготовлен в рамках итогового проекта курса «Программирование на Python».*
